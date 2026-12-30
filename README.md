@@ -9,7 +9,21 @@ Hold **Command** and slide one finger up or down the side of your trackpad to ch
 
 You get the normal macOS volume and brightness overlay, and the pointer stays still while you swipe. A thumb resting at the bottom of the trackpad is ignored, and Command shortcuts work as usual.
 
-## Install
+## Install with Homebrew
+
+```bash
+brew install NoahArram/tap/edge-swipe
+```
+
+```bash
+brew services start edge-swipe
+```
+
+This builds from source, so you need the Command Line Tools. Then allow it under Accessibility (see below). After a `brew upgrade` you may need to remove it from that list and allow it again. To remove it, run `brew services stop edge-swipe` and then `brew uninstall edge-swipe`.
+
+Use Homebrew or the script below, not both, or the tool runs twice.
+
+## Install from source
 
 Tested on macOS 27.0.1 on Apple silicon; other versions are untested. Needs the Command Line Tools (`xcode-select --install`).
 
